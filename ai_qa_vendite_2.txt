@@ -1,0 +1,51 @@
+================================================================================
+DOMANDE E RISPOSTE - AI DATA HELPER
+================================================================================
+
+Dataset: vendite_negozio.csv
+Dimensioni: 30 righe × 5 colonne
+
+================================================================================
+DOMANDA
+================================================================================
+
+C'è una tendenza di crescita o decrescita nelle vendite?
+
+================================================================================
+RISPOSTA AI
+================================================================================
+
+Ci sono dati interessanti sulle vendite del negozio. La quantità venduta è cresciuta del 78,6%, passando da un totale di 571 unità. Anche il totale delle vendite è aumentato notevolmente, con una crescita del 448,4%, raggiungendo un totale di 160.610. Tuttavia, il prezzo medio è diminuito del 12,7%, scendendo a 216,67. In generale, le vendite mostrano una tendenza di crescita, con un aumento significativo nella quantità e nel totale delle vendite, nonostante una leggera diminuzione del prezzo medio. Questo potrebbe indicare una strategia di vendita di successo, con un aumento della domanda e una capacità di vendere più prodotti a prezzi competitivi.
+
+================================================================================
+NUMERI A SUPPORTO
+================================================================================
+
+STATISTICHE CHIAVE:
+
+Quantita:
+  Media: 19.69
+  Minimo: 2.00
+  Massimo: 150.00
+  Totale: 571.00
+
+Prezzo:
+  Media: 216.67
+  Minimo: 25.00
+  Massimo: 800.00
+  Totale: 6500.00
+
+Totale:
+  Media: 5538.28
+  Minimo: 375.00
+  Massimo: 120000.00
+  Totale: 160610.00
+
+TENDENZE:
+  Quantita: 📈 Crescita del 78.6%
+  Prezzo: 📉 Decrescita del 12.7%
+  Totale: 📈 Crescita del 448.4%
+
+================================================================================
+Risposta generata automaticamente da AI Data Helper
+================================================================================

@@ -1,0 +1,92 @@
+======================================================================
+REPORT MODELLO B: CLUSTERING CLIENTI
+======================================================================
+
+MODELLO UTILIZZATO: K-Means Clustering
+
+COME FUNZIONA:
+Il K-Means è un algoritmo di clustering (raggruppamento) che divide
+i clienti in gruppi omogenei basandosi sulle loro caratteristiche:
+  • Età
+  • Reddito Annuale
+  • Spesa Annuale
+
+L'algoritmo cerca di creare gruppi dove i clienti all'interno
+sono simili tra loro, ma diversi da quelli negli altri gruppi.
+
+NUMERO DI CLUSTER: 2
+SILHOUETTE SCORE: 0.535
+
+✅ La qualità del clustering è BUONA!
+
+======================================================================
+DESCRIZIONE DEI CLUSTER
+======================================================================
+
+CLUSTER 0: 💳 Budget Enthusiasts
+----------------------------------------------------------------------
+Descrizione: Clienti con reddito medio ma alta propensione alla spesa
+Dimensione: 38 clienti (54.3%)
+Fascia età: Giovani
+
+Statistiche dettagliate:
+  Età:
+    - Media: 33.0 anni
+    - Range: 21 - 46 anni
+  Reddito Annuale:
+    - Medio: €55,553
+    - Range: €37,000 - €80,000
+  Spesa Annuale:
+    - Media: €23,947
+    - Range: €7,000 - €45,000
+  Propensione alla spesa: 43.1% del reddito
+
+CLUSTER 1: 🌟 Premium Spenders
+----------------------------------------------------------------------
+Descrizione: Clienti ad alto reddito che spendono molto
+Dimensione: 32 clienti (45.7%)
+Fascia età: Senior
+
+Statistiche dettagliate:
+  Età:
+    - Media: 54.1 anni
+    - Range: 42 - 66 anni
+  Reddito Annuale:
+    - Medio: €99,438
+    - Range: €72,000 - €128,000
+  Spesa Annuale:
+    - Media: €50,812
+    - Range: €31,000 - €75,000
+  Propensione alla spesa: 51.1% del reddito
+
+======================================================================
+IL MODELLO FUNZIONA BENE? PERCHÉ?
+======================================================================
+
+✅ SÌ, il modello funziona BENE!
+
+PERCHÉ:
+1. Il Silhouette Score di 0.535 indica che i cluster
+   sono ben separati e i clienti all'interno di ogni cluster
+   sono simili tra loro.
+
+2. I cluster identificati hanno caratteristiche distintive chiare:
+   • 💳 Budget Enthusiasts: Clienti con reddito medio ma alta propensione alla spesa
+   • 🌟 Premium Spenders: Clienti ad alto reddito che spendono molto
+
+3. Il clustering permette di:
+   • Personalizzare le strategie di marketing per ogni segmento
+   • Creare offerte mirate in base alle caratteristiche del gruppo
+   • Ottimizzare le risorse concentrandosi sui clienti più profittevoli
+
+UTILIZZI PRATICI:
+  • Marketing: Campagne pubblicitarie specifiche per ogni cluster
+  • Pricing: Strategie di prezzo differenziate
+  • Prodotti: Sviluppo prodotti per segmenti specifici
+  • Servizio clienti: Livelli di servizio personalizzati
+
+POSSIBILI MIGLIORAMENTI:
+  • Includere più features (es: frequenza acquisti, canale preferito)
+  • Raccogliere più dati storici
+  • Testare altri algoritmi (DBSCAN, Hierarchical Clustering)
+  • Validare i cluster con metriche di business

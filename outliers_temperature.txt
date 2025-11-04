@@ -1,0 +1,38 @@
+============================================================
+ANALISI VALORI STRANI (OUTLIERS) - temperature.csv
+============================================================
+
+
+METODO: IQR (Interquartile Range)
+Un valore è considerato outlier se:
+  - È inferiore a Q1 - 1.5 × IQR (outlier basso)
+  - È superiore a Q3 + 1.5 × IQR (outlier alto)
+
+
+
+============================================================
+COLONNA: Temperatura
+============================================================
+Valori normali: 29
+Outliers trovati: 1
+
+Statistiche:
+  Q1 (25° percentile): 10.70
+  Q3 (75° percentile): 15.88
+  IQR (Q3 - Q1): 5.18
+  Limite inferiore: 2.94
+  Limite superiore: 23.64
+
+Valori sospetti identificati:
+  - Riga 25: 45.30 → troppo ALTO (> 23.64)
+    Deviazione dal limite: 21.66
+    Data: 2025-01-25
+    Citta: Napoli
+    Umidita: 60.0
+
+PERCHÉ QUESTI VALORI SONO STRANI:
+  - La media dei valori normali è 14.29
+  - La deviazione standard è 6.59
+  - Gli outliers si discostano significativamente
+  - Potrebbero essere errori di inserimento dati o eventi eccezionali
+  - Valore 45.30: 4.71 deviazioni standard dalla media

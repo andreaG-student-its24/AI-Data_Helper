@@ -1,0 +1,51 @@
+Email,Lunghezza,Num_Link,Num_Maiuscole,Ha_Urgenza,Spam
+"Ciao, come stai?",18,0,1,0,0
+"VINCI ORA!!! Clicca qui!!!",27,1,15,1,1
+"Riunione domani alle 10",23,0,1,0,0
+"OFFERTA LIMITATA! COMPRA SUBITO!",33,0,26,1,1
+"Ti ricordi del progetto?",24,0,1,0,0
+"Guadagna 5000€ al giorno!",25,1,2,1,1
+"Il report è pronto",18,0,1,0,0
+"URGENTE!!! Rispondi ora!!!",26,0,18,1,1
+"Ci vediamo stasera",18,0,1,0,0
+"Premio in palio! Registrati!",28,1,2,1,1
+"Ho finito il documento",22,0,1,0,0
+"GRATIS!!! Non perdere tempo!",28,0,19,1,1
+"Tutto ok per domani?",19,0,1,0,0
+"Clicca qui per milioni!!!",25,1,1,1,1
+"La presentazione è pronta",25,0,1,0,0
+"OCCASIONE UNICA!!!",18,0,16,1,1
+"Posso chiamarti dopo?",21,0,1,0,0
+"FAI SOLDI FACILI ORA!!!",23,0,17,1,1
+"Il cliente ha approvato",23,0,1,0,0
+"VINCITA GARANTITA!!!",20,0,18,1,1
+"Grazie per l'aiuto",17,0,1,0,0
+"SCONTO 90%!!! AFFRETTATI!!!",27,1,20,1,1
+"Quando possiamo incontrarci?",28,0,1,0,0
+"Diventa ricco subito!!!",23,1,1,1,1
+"Il progetto procede bene",24,0,1,0,0
+"CLICCA QUI!!! URGENTE!!!",24,1,16,1,1
+"Ti mando i file domani",22,0,1,0,0
+"PREMIO GARANTITO!!!",19,0,17,1,1
+"Ho bisogno del tuo parere",25,0,1,0,0
+"OFFERTA SHOCK!!! Solo oggi!!!",29,1,18,1,1
+"La riunione è confermata",24,0,1,0,0
+"GUADAGNA SENZA LAVORARE!!!",26,0,24,1,1
+"Tutto risolto, grazie",21,0,1,0,0
+"FORTUNA IMMEDIATA!!!",20,0,18,1,1
+"Il budget è approvato",21,0,1,0,0
+"MIGLIAIA DI EURO GRATIS!!!",26,1,20,1,1
+"A che ora ci vediamo?",20,0,1,0,0
+"ULTIMO GIORNO!!! COMPRA!!!",26,0,19,1,1
+"Il team è d'accordo",19,0,1,0,0
+"VINCITA FACILE!!! Clicca!!!",27,1,19,1,1
+"Ottimo lavoro, complimenti",26,0,1,0,0
+"SOLDI VELOCI!!! GRATIS!!!",25,0,21,1,1
+"Ci aggiorniamo settimana prossima",33,0,1,0,0
+"FORTUNA ORA!!! Non aspettare!!!",31,1,17,1,1
+"Il documento è stato inviato",28,0,1,0,0
+"PREMIO SICURO!!! Registrati!!!",30,1,19,1,1
+"Perfetto, procediamo così",25,0,1,0,0
+"OFFERTA IRRIPETIBILE!!!",23,0,20,1,1
+"Ho letto la tua proposta",24,0,1,0,0
+"CLICCA E VINCI SUBITO!!!",24,1,18,1,1

@@ -1,0 +1,134 @@
+============================================================
+ANALISI VALORI STRANI (OUTLIERS) - vendite_negozio.csv
+============================================================
+
+
+METODO: IQR (Interquartile Range)
+Un valore è considerato outlier se:
+  - È inferiore a Q1 - 1.5 × IQR (outlier basso)
+  - È superiore a Q3 + 1.5 × IQR (outlier alto)
+
+
+
+============================================================
+COLONNA: Quantita
+============================================================
+Valori normali: 28
+Outliers trovati: 1
+
+Statistiche:
+  Q1 (25° percentile): 8.00
+  Q3 (75° percentile): 22.00
+  IQR (Q3 - Q1): 14.00
+  Limite inferiore: -13.00
+  Limite superiore: 43.00
+
+Valori sospetti identificati:
+  - Riga 25: 150.00 → troppo ALTO (> 43.00)
+    Deviazione dal limite: 107.00
+    Data: 2025-01-25
+    Prodotto: Laptop
+    Prezzo: 800
+
+PERCHÉ QUESTI VALORI SONO STRANI:
+  - La media dei valori normali è 19.69
+  - La deviazione standard è 26.53
+  - Gli outliers si discostano significativamente
+  - Potrebbero essere errori di inserimento dati o eventi eccezionali
+  - Valore 150.00: 4.91 deviazioni standard dalla media
+
+============================================================
+COLONNA: Prezzo
+============================================================
+Valori normali: 25
+Outliers trovati: 5
+
+Statistiche:
+  Q1 (25° percentile): 45.00
+  Q3 (75° percentile): 300.00
+  IQR (Q3 - Q1): 255.00
+  Limite inferiore: -337.50
+  Limite superiore: 682.50
+
+Valori sospetti identificati:
+  - Riga 1: 800.00 → troppo ALTO (> 682.50)
+    Deviazione dal limite: 117.50
+    Data: 2025-01-01
+    Prodotto: Laptop
+    Quantita: 5.0
+
+  - Riga 7: 800.00 → troppo ALTO (> 682.50)
+    Deviazione dal limite: 117.50
+    Data: 2025-01-07
+    Prodotto: Laptop
+    Quantita: 3.0
+
+  - Riga 13: 800.00 → troppo ALTO (> 682.50)
+    Deviazione dal limite: 117.50
+    Data: 2025-01-13
+    Prodotto: Laptop
+    Quantita: 7.0
+
+  - Riga 19: 800.00 → troppo ALTO (> 682.50)
+    Deviazione dal limite: 117.50
+    Data: 2025-01-19
+    Prodotto: Laptop
+    Quantita: 2.0
+
+  - Riga 25: 800.00 → troppo ALTO (> 682.50)
+    Deviazione dal limite: 117.50
+    Data: 2025-01-25
+    Prodotto: Laptop
+    Quantita: 150.0
+
+PERCHÉ QUESTI VALORI SONO STRANI:
+  - La media dei valori normali è 216.67
+  - La deviazione standard è 281.59
+  - Gli outliers si discostano significativamente
+  - Potrebbero essere errori di inserimento dati o eventi eccezionali
+  - Valore 800.00: 2.07 deviazioni standard dalla media
+  - Valore 800.00: 2.07 deviazioni standard dalla media
+  - Valore 800.00: 2.07 deviazioni standard dalla media
+  - Valore 800.00: 2.07 deviazioni standard dalla media
+  - Valore 800.00: 2.07 deviazioni standard dalla media
+
+============================================================
+COLONNA: Totale
+============================================================
+Valori normali: 26
+Outliers trovati: 3
+
+Statistiche:
+  Q1 (25° percentile): 810.00
+  Q3 (75° percentile): 1800.00
+  IQR (Q3 - Q1): 990.00
+  Limite inferiore: -675.00
+  Limite superiore: 3285.00
+
+Valori sospetti identificati:
+  - Riga 1: 4000.00 → troppo ALTO (> 3285.00)
+    Deviazione dal limite: 715.00
+    Data: 2025-01-01
+    Prodotto: Laptop
+    Quantita: 5.0
+
+  - Riga 13: 5600.00 → troppo ALTO (> 3285.00)
+    Deviazione dal limite: 2315.00
+    Data: 2025-01-13
+    Prodotto: Laptop
+    Quantita: 7.0
+
+  - Riga 25: 120000.00 → troppo ALTO (> 3285.00)
+    Deviazione dal limite: 116715.00
+    Data: 2025-01-25
+    Prodotto: Laptop
+    Quantita: 150.0
+
+PERCHÉ QUESTI VALORI SONO STRANI:
+  - La media dei valori normali è 5538.28
+  - La deviazione standard è 22042.68
+  - Gli outliers si discostano significativamente
+  - Potrebbero essere errori di inserimento dati o eventi eccezionali
+  - Valore 4000.00: 0.07 deviazioni standard dalla media
+  - Valore 5600.00: 0.00 deviazioni standard dalla media
+  - Valore 120000.00: 5.19 deviazioni standard dalla media

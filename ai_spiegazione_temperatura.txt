@@ -1,0 +1,13 @@
+SPIEGAZIONE STATISTICHE - Temperatura
+======================================================================
+
+File: temperature.csv
+Colonna: Temperatura
+
+STATISTICHE:
+- Media: 14.29
+- Massimo: 45.3
+- Minimo: 7.8
+
+SPIEGAZIONE AI:
+Queste statistiche ci dicono qualcosa sulla temperatura registrata in un dataset. La temperatura media è di 14,29 gradi, il che significa che se prendiamo tutte le temperature e le mettiamo insieme, il valore medio è questo. Le temperature possono variare molto, dal minimo di 7,8 gradi al massimo di 45,3 gradi.

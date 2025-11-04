@@ -1,0 +1,13 @@
+SPIEGAZIONE STATISTICHE - Totale
+======================================================================
+
+File: vendite_negozio.csv
+Colonna: Totale
+
+STATISTICHE:
+- Media: 5538.28
+- Massimo: 120000.0
+- Minimo: 375.0
+
+SPIEGAZIONE AI:
+Le statistiche mostrano che le vendite totali del negozio hanno una media di circa 5.538 euro. Il valore più alto registrato è stato di 120.000 euro, mentre il più basso è stato di 375 euro. Ciò significa che le vendite giornaliere o mensili del negozio oscillano tra questi valori, con una media di circa 5.538 euro.

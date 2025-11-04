@@ -1,0 +1,52 @@
+======================================================================
+REPORT MODELLO A: CLASSIFICAZIONE EMAIL SPAM
+======================================================================
+
+MODELLO UTILIZZATO: Decision Tree Classifier
+
+COME FUNZIONA:
+Il Decision Tree (Albero Decisionale) è un algoritmo che impara
+una serie di regole 'se-allora' dai dati di training.
+Per ogni email, il modello fa domande sulle sue caratteristiche:
+  - Quante lettere maiuscole ha?
+  - Contiene link?
+  - Ha parole urgenti?
+  - Quanto è lunga?
+
+RISULTATI:
+  Accuracy: 100.00%
+
+MATRICE DI CONFUSIONE:
+  Veri Negativi:  8 (Email legittime classificate correttamente)
+  Falsi Positivi: 0 (Email legittime sbagliate per spam)
+  Falsi Negativi: 0 (Email spam non rilevate)
+  Veri Positivi:  7 (Email spam classificate correttamente)
+
+FEATURES PIÙ IMPORTANTI:
+  Ha_Urgenza: 1.000
+  Lunghezza: 0.000
+  Num_Link: 0.000
+  Num_Maiuscole: 0.000
+
+IL MODELLO FUNZIONA BENE? PERCHÉ?
+----------------------------------------------------------------------
+✅ SÌ, il modello funziona MOLTO BENE!
+
+PERCHÉ:
+1. L'accuracy del 100.0% indica che il modello
+   riesce a classificare correttamente la maggior parte delle email.
+
+2. Le features scelte (maiuscole, link, urgenza, lunghezza) sono
+   indicatori efficaci per distinguere spam da email legittime.
+
+3. Il Decision Tree è un algoritmo interpretabile: possiamo vedere
+   esattamente quali regole usa per classificare le email.
+
+4. La matrice di confusione mostra pochi errori, specialmente
+   nei falsi negativi (spam non rilevate), che sono i più pericolosi.
+
+POSSIBILI MIGLIORAMENTI:
+  • Aggiungere più features (es: presenza parole chiave)
+  • Raccogliere più dati per il training
+  • Testare altri algoritmi (Random Forest, SVM)
+  • Ottimizzare gli iperparametri del modello

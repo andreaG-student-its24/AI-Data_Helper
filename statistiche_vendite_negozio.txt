@@ -1,0 +1,41 @@
+============================================================
+STATISTICHE BASE - vendite_negozio.csv
+============================================================
+
+
+Numero di righe: 30
+Numero di colonne: 5
+Colonne: Data, Prodotto, Quantita, Prezzo, Totale
+
+
+
+============================================================
+COLONNA: Quantita
+============================================================
+Media: 19.69
+Massimo: 150.0
+Minimo: 2.0
+Dati mancanti: 1
+
+============================================================
+COLONNA: Prezzo
+============================================================
+Media: 216.67
+Massimo: 800
+Minimo: 25
+Dati mancanti: 0
+
+============================================================
+COLONNA: Totale
+============================================================
+Media: 5538.28
+Massimo: 120000.0
+Minimo: 375.0
+Dati mancanti: 1
+
+============================================================
+RIEPILOGO DATI MANCANTI
+============================================================
+Totale dati mancanti nel dataset: 2
+  - Quantita: 1 valori mancanti
+  - Totale: 1 valori mancanti
